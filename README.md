@@ -2,7 +2,7 @@
       <h2>Hi 👋, I'm Kasra Zarei</h2>
       <hr>
       <h3><a href="https://github.com/kasrazarei39#Blockchain-Developer">Blockchain Developer</a></h3>
-<p>🎓 Graduated with a B.Sc. in Computer Engineering from <a href="https://aut.ac.ir/">Amirkabir University of Technology</a></p>
+<p>🎓 Graduated with a B.Sc. in Computer Engineering from <a href="https://aut.ac.ir/en">Amirkabir University of Technology</a></p>
       <p>📫 How to reach me:</p>
 <a href="https://www.linkedin.com/in/kasrazarei/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
